@@ -1,2 +1,2 @@
-# le-dernier-verre.github.io
-La ville du Dernier Verre à explorer en 3D
+# Le Dernier Verre
+Une enquête en 3D à la première personne : marcher dans la ville, trouver six pièces, démasquer celui qui a fait les vidéos.
